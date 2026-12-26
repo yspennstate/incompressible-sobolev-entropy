@@ -9,3 +9,5 @@ condition on the first-order remainder under which Pesin's formula does hold.
 
 - `Entropy-and-Dissipation.pdf`: the paper
 - `Entropy-and-Dissipation.tex`: the source
+
+DOI: [10.5281/zenodo.25669304](https://doi.org/10.5281/zenodo.25669304)
