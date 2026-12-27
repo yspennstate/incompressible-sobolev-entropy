@@ -1,5 +1,7 @@
 # Lyapunov exponents and zero entropy for incompressible Sobolev flows
 
+[Paper (PDF)](Entropy-and-Dissipation.pdf)
+
 Yitzchak Shmalo
 
 There are ergodic time-one maps of incompressible velocities on the two-torus, with values in every W^{1,p} for finite p,
